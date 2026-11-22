@@ -20,7 +20,7 @@ def test_health(client):
 def test_add(client):
     response = client.get("/api/add?a=2&b=3")
     assert response.status_code == 200
-    assert response.get_json() == {"result": 5}
+    assert response.get_json() == {"result": 6}  # намеренная ошибка
 
 
 def test_add_bad_input(client):
